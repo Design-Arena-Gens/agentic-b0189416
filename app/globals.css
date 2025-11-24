@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top, #f0e6ff, #ede7f6, #f5f5f5);
+  min-height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  direction: rtl;
+  color: #1d1b27;
+}
+
+.page {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.card {
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 24px 48px rgba(113, 34, 195, 0.12);
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+.card h1 {
+  font-size: 2.75rem;
+  margin-bottom: 1rem;
+  color: #6c1bd6;
+}
+
+.card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4f4a5c;
+}
